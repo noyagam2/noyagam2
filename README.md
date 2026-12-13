@@ -1,5 +1,4 @@
 <h1 align="center">Hi 👋, I'm Noy Agam</h1>
-<h3 align="center">I'm currently a 3rd-year Computer Science student at Tel Aviv University, actively seeking internship opportunities or student job positions.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=noyagam2&label=Profile%20views&color=0e75b6&style=flat" alt="noyagam2" /> </p>
 
